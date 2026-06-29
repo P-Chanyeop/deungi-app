@@ -1,0 +1,14 @@
+# 빌드 산출물 (릴리즈로 배포 — 저장소엔 커밋 안 함)
+dist/
+*.msi
+*.exe
+
+# Pake / Tauri / Node 빌드 캐시
+node_modules/
+src-tauri/target/
+target/
+
+# OS
+Thumbs.db
+.DS_Store
+*.log
